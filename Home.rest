@@ -1,0 +1,8 @@
+Welcome to the open_mafia_engine wiki!
+======================================
+
+This project is currently under construction.
+
+The aim is to create a very flexible engine for mafia-like games, in Python. This includes the "normal" versions many people play in real life, IRC and forum mafia/werewolf games.
+
+A proof-of-concept already exists at https://github.com/NowanIlfideme/MafiaEngine, but it's difficult to extend, so we're rewriting it. 😃 
