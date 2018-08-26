@@ -1,14 +1,16 @@
-Possible Architectures
-======================
+Possible Action Resolution Systems
+==================================
 
-Below are several of the architectures we've discussed and think 
-may have some merit for our situation.
+Below are several of the architectures we've discussed and think may have some merit for our situation. 
+Note that we can also use a mix of several together, to complement different systems.
 
 
 Priority Queue
 --------------
 
-Description: Actions have a fixed priority, and their order is based on them activating in a particular order.
+Description: 
+
+    Actions have a fixed priority, and their order is based on them activating in a particular order.
 
 Pros: Simple to implement and explain.
 
@@ -36,11 +38,25 @@ Cons: Ad-hoc, hard to extend (PoC used this, adding new actions was difficult), 
 Graph Resolution
 ----------------
 
-Description: Actions are represented as a graph, with order resolution decided by the engine (not the actions).
+Description: 
+
+    Actions are represented as a graph, with order resolution decided by the engine (not the actions).
 
 Pros: Ordering and execution are separated.
 
 Cons: Very difficult to predict side-effects, probably hard to extend.
+
+
+Stack Resolution
+----------------
+
+Description: 
+
+    Actions resolve on a stack, with triggered abilities getting added to the stack (similarly to Magic: The Gathering). This is similar to the Event system, except it's a logical stack instead of an execution stack.
+
+Pros: Can work with Actions as objects rather than procedures.
+
+Cons: Additional formalism?
 
 
 <type>
