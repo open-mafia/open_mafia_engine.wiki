@@ -1,0 +1,32 @@
+Possible Architectures
+======================
+
+Below are several of the architectures we've discussed and think 
+may have some merit for our situation.
+
+Event-Driven
+------------
+
+Description: 
+
+Pros: 
+
+Cons:
+
+Graph Resolution
+----------------
+
+Description: 
+
+Pros: 
+
+Cons:
+
+<type>
+----------------
+
+Description: 
+
+Pros: 
+
+Cons:
